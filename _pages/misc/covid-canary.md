@@ -48,7 +48,7 @@ It is too late to attempt a Zero COVID policy, and the vaccines have proven to b
 
 ### *Don't you think this is all a bit overkill?*
 
-You are a fucking idiot. COVID has been demonstrated to cause the following symptoms in young, healthy adults with no discernable comorbidities:
+COVID has been demonstrated to cause the following symptoms in young, healthy adults with no discernable comorbidities:
 
 * long-term "brain fog", described by a friend who had it as "a drop in IQ by 15 points"
 * loss of senses of taste and smell; I know one person who didn't get hers back for two years
