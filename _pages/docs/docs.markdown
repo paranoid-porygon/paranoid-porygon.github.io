@@ -12,6 +12,9 @@ permalink: /docs/
 
 [Hardened Debian](/docs/hardened-debian)
 
+## Homelab
+
+[Proxmox](/docs/homelab/proxmox)
 
 # Miscellaneous Documents
 
