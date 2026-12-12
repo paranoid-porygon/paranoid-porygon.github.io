@@ -32,10 +32,10 @@ Overview<br>
 │ │ ├─qbittorrent/\*arr stack host (seedbox)<br>
 │ │ ├─Media server (Jellyfin, ersatzTV)<br>
 │ │ └─Home Assistant (home automation hub)<br>
-│ │&nbsp;&nbsp;&nbsp;├─Phillips Hue Hub (smart lights)<br>
-│ │&nbsp;&nbsp;&nbsp;└─Reolink Cameras<br>
-│ │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Doorbell cam<br>
-│ │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Indoor cams<br>
+│ │&nbsp;&nbsp;&nbsp;&nbsp;├─Phillips Hue Hub (smart lights)<br>
+│ │&nbsp;&nbsp;&nbsp;&nbsp;└─Reolink Cameras<br>
+│ │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Doorbell cam<br>
+│ │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Indoor cams<br>
 │ └─Containers<br>
 ├─LLM server<br>
 └─Power stack<br>
