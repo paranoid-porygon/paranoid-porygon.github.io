@@ -4,6 +4,9 @@ title: "Wazuh home SIEM and XDR"
 permalink: /docs/homelab/wazuh
 ---
 
+* This will become a table of contents (this text will be scrapped).
+{:toc}
+
 # Wazuh
 
 [Wazuh](https://wazuh.com/) is an open source Security Information and Event Management (SIEM) and Extended Detection and Response (XDR) platform. It works using a central server to collect and monitor aggregated log data and client-side software called an endpoint agent to generate those logs and events to send to the server.
