@@ -32,17 +32,17 @@ Overview<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─qbittorrent/\*arr stack host (seedbox)<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─Media server (Jellyfin, ersatzTV)<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;└─Home Assistant (home automation hub)<br>
-│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Phillips Hue Hub (smart lights)<br>
-│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Reolink Cameras<br>
-│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Doorbell cam<br>
-│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Indoor cams<br>
+│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Phillips Hue Hub (smart lights)<br>
+│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Reolink Cameras<br>
+│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Doorbell cam<br>
+│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Indoor cams<br>
 │&nbsp;&nbsp;└─Containers<br>
 ├─LLM server<br>
 └─Power stack<br>
-&nbsp;&nbsp;&nbsp;├─Smart power strip<br>
-&nbsp;&nbsp;&nbsp;├─Automated Transfer Switch<br>
-&nbsp;&nbsp;&nbsp;└─Uninterruptible Power Supply<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├─Smart power strip<br>
+&nbsp;&nbsp;&nbsp;&nbsp;├─Automated Transfer Switch<br>
+&nbsp;&nbsp;&nbsp;&nbsp;└─Uninterruptible Power Supply<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
 <br>
 
 [opnsense]: /docs/homelab/network/opnsense
