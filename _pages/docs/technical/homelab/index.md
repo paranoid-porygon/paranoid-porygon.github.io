@@ -8,40 +8,40 @@ permalink: /docs/homelab
 
 This page and its children are documentation covering how I set up my own homelab, home network, various servers and machines on that network, and related procedures. This is here mostly for my own reference in case I can't access my local documentation or suffer a catastrophic outage (i.e. my house burns down) and need to rebuild from scratch, but it should also be useful to anyone interested in building their own home lab/network and want to copy my homework.
 
-Overview
-├─OPNsense (firewall/router/gateway)
-├─Network switches and APs
-│ ├─Mikrotik devices
-│ │ ├─CRS310
-│ │ ├─CRS112
-│ │ └─wAPax
-│ └─TP-Link Devices
-│   └─dumb switch for LAN parties
-├─[ProxMox (hypervisor)](/docs/homelab/proxmox)
-│ ├─Virtual machines
-│ │ ├─Alma Linux VM template
-│ │ │ └─web-facing container (used for web pages, exposed apps, etc)
-│ │ ├─Wazuh server (SIEM, XDR)
-│ │ ├─TrueNAS (NAS, containerized app host)
-│ │ │ ├─SMB (samba) file shares
-│ │ │ ├─Syncthing
-│ │ │ ├─Linkwarden
-│ │ │ ├─Immich
-│ │ │ └─Kywix
-│ │ ├─Mullvad VPN gateway
-│ │ ├─qbittorrent host (seedbox)
-│ │ └─Home Assistant (home automation hub)
-│ │   ├─Phillips Hue Hub (smart lights)
-│ │   └─Reolink Cameras
-│ │     ├─Doorbell cam
-│ │     └─Indoor cams
-│ └─Containers
-├─LLM server
-└─Power stack
-  ├─Automated Transfer Switch
-  ├─Uninterruptible Power Supply
-  └─Battery Expansion Bay(s)
-
+Overview<br>
+├─OPNsense (firewall/router/gateway)<br>
+├─Network switches and APs<br>
+│ ├─Mikrotik devices<br>
+│ │ ├─CRS310<br>
+│ │ ├─CRS112<br>
+│ │ └─wAPax<br>
+│ └─TP-Link Devices<br>
+│   └─dumb switch for LAN parties<br>
+├─[ProxMox (hypervisor)](/docs/homelab/proxmox)<br>
+│ ├─Virtual machines<br>
+│ │ ├─Alma Linux VM template<br>
+│ │ │ └─web-facing container (used for web pages, exposed apps, etc)<br>
+│ │ ├─Wazuh server (SIEM, XDR)<br>
+│ │ ├─TrueNAS (NAS, containerized app host)<br>
+│ │ │ ├─SMB (samba) file shares<br>
+│ │ │ ├─Syncthing<br>
+│ │ │ ├─Linkwarden<br>
+│ │ │ ├─Immich<br>
+│ │ │ └─Kywix<br>
+│ │ ├─Mullvad VPN gateway<br>
+│ │ ├─qbittorrent host (seedbox)<br>
+│ │ └─Home Assistant (home automation hub)<br>
+│ │   ├─Phillips Hue Hub (smart lights)<br>
+│ │   └─Reolink Cameras<br>
+│ │     ├─Doorbell cam<br>
+│ │     └─Indoor cams<br>
+│ └─Containers<br>
+├─LLM server<br>
+└─Power stack<br>
+  ├─Automated Transfer Switch<br>
+  ├─Uninterruptible Power Supply<br>
+  └─Battery Expansion Bay(s)<br>
+<br>
 
 ## Machines
 
