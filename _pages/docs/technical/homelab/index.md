@@ -39,10 +39,10 @@ Overview<br>
 │ └─Containers<br>
 ├─LLM server<br>
 └─Power stack<br>
- &nbsp;├─Smart power strip<br>
- &nbsp;├─Automated Transfer Switch<br>
- &nbsp;└─Uninterruptible Power Supply<br>
- &nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
+&nbsp;&nbsp;├─Smart power strip<br>
+&nbsp;&nbsp;├─Automated Transfer Switch<br>
+&nbsp;&nbsp;└─Uninterruptible Power Supply<br>
+&nbsp;&nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
 <br>
 
 [opnsense]: /docs/homelab/network/opnsense
