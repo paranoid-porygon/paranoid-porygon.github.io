@@ -16,7 +16,7 @@ Overview<br>
 │ │ ├─CRS112<br>
 │ │ └─wAPax<br>
 │ └─TP-Link Devices<br>
-│ &nbsp;&nbsp;&nbsp;└─dumb switch for LAN parties<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;└─dumb switch for LAN parties<br>
 ├─[ProxMox (hypervisor)][proxmox]<br>
 │ ├─Virtual machines<br>
 │ │ ├─Alma Linux VM template<br>
@@ -32,10 +32,10 @@ Overview<br>
 │ │ ├─qbittorrent/\*arr stack host (seedbox)<br>
 │ │ ├─Media server (Jellyfin, ersatzTV)<br>
 │ │ └─Home Assistant (home automation hub)<br>
-│ │ &nbsp;&nbsp;├─Phillips Hue Hub (smart lights)<br>
-│ │ &nbsp;&nbsp;└─Reolink Cameras<br>
-│ │ &nbsp;&nbsp;&nbsp;&nbsp;├─Doorbell cam<br>
-│ │ &nbsp;&nbsp;&nbsp;&nbsp;└─Indoor cams<br>
+│ │&nbsp;&nbsp;&nbsp;├─Phillips Hue Hub (smart lights)<br>
+│ │&nbsp;&nbsp;&nbsp;└─Reolink Cameras<br>
+│ │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Doorbell cam<br>
+│ │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Indoor cams<br>
 │ └─Containers<br>
 ├─LLM server<br>
 └─Power stack<br>
