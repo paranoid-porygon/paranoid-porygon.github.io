@@ -19,7 +19,7 @@ Overview<br>
 │&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─dumb switch for LAN parties<br>
 ├─[ProxMox (hypervisor)][proxmox]<br>
 │&nbsp;&nbsp;├─Virtual machines<br>
-│&nbsp;&nbsp;│&nbsp;&nbsp;├─[Alma Linux VM template][alma-template]<br>
+│&nbsp;&nbsp;│&nbsp;&nbsp;├─Alma Linux VM template<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;│&nbsp;&nbsp;└─web-facing template (used for web pages, exposed apps, etc)<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─[Wazuh server (SIEM, XDR)][wazuh]<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─TrueNAS (NAS, containerized app host)<br>
