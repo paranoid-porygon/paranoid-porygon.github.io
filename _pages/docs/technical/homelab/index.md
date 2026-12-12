@@ -39,18 +39,11 @@ Overview<br>
 │ └─Containers<br>
 ├─LLM server<br>
 └─Power stack<br>
-&nbsp;├─Automated Transfer Switch<br>
-&nbsp;├─Uninterruptible Power Supply<br>
-&nbsp;└─Battery Expansion Bay(s)<br>
+ &nbsp;├─Smart power strip<br>
+ &nbsp;├─Automated Transfer Switch<br>
+ &nbsp;└─Uninterruptible Power Supply<br>
+ &nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
 <br>
-
-### To-implement
-
-* ethernet power controller / smart power strip
-* Network Video Recorder
-* Hardware NAS
-
-
 
 [opnsense]: /docs/homelab/network/opnsense
 [proxmox]: /docs/homelab/proxmox
