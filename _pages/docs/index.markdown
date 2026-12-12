@@ -7,7 +7,7 @@ permalink: /docs/
 # Technical Documentation
 
 * Desktop Computer Setup
-  - [Hardened Debian](/docs/hardened-debian)
+  * [Hardened Debian](/docs/hardened-debian)
 * [Homelab](/docs/homelab)
 
 
