@@ -20,7 +20,7 @@ Overview<br>
 ├─[ProxMox (hypervisor)][proxmox]<br>
 │ ├─Virtual machines<br>
 │ │ ├─Alma Linux VM template<br>
-│ │ │ └─web-facing container (used for web pages, exposed apps, etc)<br>
+│ │ │ └─web-facing template (used for web pages, exposed apps, etc)<br>
 │ │ ├─Wazuh server (SIEM, XDR)<br>
 │ │ ├─TrueNAS (NAS, containerized app host)<br>
 │ │ │ ├─SMB (samba) file shares<br>
