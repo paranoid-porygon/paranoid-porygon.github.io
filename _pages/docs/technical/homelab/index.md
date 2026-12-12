@@ -16,7 +16,7 @@ Overview<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─CRS112<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;└─wAPax<br>
 │&nbsp;&nbsp;└─TP-Link Devices<br>
-│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─dumb switch for LAN parties<br>
+│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─dumb switch for LAN parties<br>
 ├─[ProxMox (hypervisor)][proxmox]<br>
 │&nbsp;&nbsp;├─Virtual machines<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─Alma Linux VM template<br>
@@ -42,7 +42,7 @@ Overview<br>
 &nbsp;&nbsp;&nbsp;&nbsp;├─Smart power strip<br>
 &nbsp;&nbsp;&nbsp;&nbsp;├─Automated Transfer Switch<br>
 &nbsp;&nbsp;&nbsp;&nbsp;└─Uninterruptible Power Supply<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
 <br>
 
 [opnsense]: /docs/homelab/network/opnsense
