@@ -9,7 +9,7 @@ permalink: /docs/homelab
 This page and its children are documentation covering how I set up my own homelab, home network, various servers and machines on that network, and related procedures. This is here mostly for my own reference in case I can't access my local documentation or suffer a catastrophic outage (i.e. my house burns down) and need to rebuild from scratch, but it should also be useful to anyone interested in building their own home lab/network and want to copy my homework.
 
 Overview<br>
-├─[OPNsense (firewall/router/gateway)][opnsense]<br>
+├─OPNsense (firewall, router, gateway)<br>
 ├─Network switches and APs<br>
 │&nbsp;&nbsp;├─Mikrotik devices<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─CRS310<br>
@@ -29,7 +29,7 @@ Overview<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;│&nbsp;&nbsp;├─Immich<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;│&nbsp;&nbsp;└─Kywix<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─Mullvad VPN gateway<br>
-│&nbsp;&nbsp;│&nbsp;&nbsp;├─qbittorrent/\*arr stack host (seedbox)<br>
+│&nbsp;&nbsp;│&nbsp;&nbsp;├─qbittorrent + \*arr stack host (seedbox)<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─Media server (Jellyfin, ersatzTV)<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;└─Home Assistant (home automation hub)<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├─Phillips Hue Hub (smart lights)<br>
