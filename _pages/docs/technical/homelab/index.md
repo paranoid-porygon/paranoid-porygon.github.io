@@ -10,7 +10,7 @@ This page and its children are documentation covering how I set up my own homela
 
 ## Overview, installation, and setup procedures
 
-├─OPNsense (firewall, router, gateway)<br>
+├─[OPNsense (firewall, router, gateway)][opnsense]<br>
 ├─Network switches and APs<br>
 │&nbsp;&nbsp;├─Mikrotik devices<br>
 │&nbsp;&nbsp;│&nbsp;&nbsp;├─CRS310<br>
