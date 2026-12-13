@@ -8,7 +8,8 @@ permalink: /docs/homelab
 
 This page and its children are documentation covering how I set up my own homelab, home network, various servers and machines on that network, and related procedures. This is here mostly for my own reference in case I can't access my local documentation or suffer a catastrophic outage (i.e. my house burns down) and need to rebuild from scratch, but it should also be useful to anyone interested in building their own home lab/network and want to copy my homework.
 
-Overview<br>
+## Overview, installation, and setup procedures
+
 ├─OPNsense (firewall, router, gateway)<br>
 ├─Network switches and APs<br>
 │&nbsp;&nbsp;├─Mikrotik devices<br>
@@ -44,6 +45,13 @@ Overview<br>
 &nbsp;&nbsp;&nbsp;&nbsp;└─Uninterruptible Power Supply<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└─Battery Expansion Bay(s)<br>
 <br>
+
+## Backup, update, and recovery procedures
+
+* Backups
+* Updates
+* Recovery
+
 
 [opnsense]: /docs/homelab/network/opnsense
 [proxmox]: /docs/homelab/proxmox
