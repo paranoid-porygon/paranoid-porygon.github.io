@@ -53,7 +53,7 @@ This page and its children are documentation covering how I set up my own homela
 * Recovery
 
 
-[opnsense]: /docs/homelab/network/opnsense
+[opnsense]: /docs/homelab/opnsense
 [proxmox]: /docs/homelab/proxmox
 [alma-template]: /docs/homelab/proxmox/alma-vm-template
 [wazuh]: /docs/homelab/wazuh
